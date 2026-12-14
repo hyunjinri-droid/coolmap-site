@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T21:40:29.637Z",
+  "generatedAt": "2026-12-14T14:09:55.695Z",
   "baseDate": "20261214",
-  "baseTime": "0500",
+  "baseTime": "2000",
   "items": [
     {
       "gu": "종로구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -15,7 +15,7 @@
     {
       "gu": "중구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -23,18 +23,18 @@
     },
     {
       "gu": "용산구",
-      "tmp": 5,
-      "reh": 75,
-      "feelsLikeC": 5,
+      "tmp": 4,
+      "reh": 70,
+      "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
       "recommendation": "외출하기 좋은 날씨예요"
     },
     {
       "gu": "성동구",
-      "tmp": 5,
-      "reh": 75,
-      "feelsLikeC": 5,
+      "tmp": 4,
+      "reh": 65,
+      "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
       "recommendation": "외출하기 좋은 날씨예요"
@@ -42,7 +42,7 @@
     {
       "gu": "광진구",
       "tmp": 5,
-      "reh": 75,
+      "reh": 65,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -50,9 +50,9 @@
     },
     {
       "gu": "동대문구",
-      "tmp": 5,
-      "reh": 75,
-      "feelsLikeC": 5,
+      "tmp": 4,
+      "reh": 65,
+      "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
       "recommendation": "외출하기 좋은 날씨예요"
@@ -60,7 +60,7 @@
     {
       "gu": "중랑구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -69,7 +69,7 @@
     {
       "gu": "성북구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -78,7 +78,7 @@
     {
       "gu": "강북구",
       "tmp": 4,
-      "reh": 75,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -87,7 +87,7 @@
     {
       "gu": "도봉구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 65,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -96,7 +96,7 @@
     {
       "gu": "노원구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 65,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -105,7 +105,7 @@
     {
       "gu": "은평구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -114,7 +114,7 @@
     {
       "gu": "서대문구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -123,7 +123,7 @@
     {
       "gu": "마포구",
       "tmp": 4,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -132,7 +132,7 @@
     {
       "gu": "양천구",
       "tmp": 5,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -141,7 +141,7 @@
     {
       "gu": "강서구",
       "tmp": 5,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -150,7 +150,7 @@
     {
       "gu": "구로구",
       "tmp": 5,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -159,7 +159,7 @@
     {
       "gu": "금천구",
       "tmp": 5,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -168,7 +168,7 @@
     {
       "gu": "영등포구",
       "tmp": 5,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -176,9 +176,18 @@
     },
     {
       "gu": "동작구",
-      "tmp": 5,
-      "reh": 80,
-      "feelsLikeC": 5,
+      "tmp": 4,
+      "reh": 70,
+      "feelsLikeC": 4,
+      "heatWaveAlert": false,
+      "heatWaveSource": "official",
+      "recommendation": "외출하기 좋은 날씨예요"
+    },
+    {
+      "gu": "관악구",
+      "tmp": 4,
+      "reh": 70,
+      "feelsLikeC": 4,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
       "recommendation": "외출하기 좋은 날씨예요"
@@ -186,7 +195,7 @@
     {
       "gu": "서초구",
       "tmp": 5,
-      "reh": 80,
+      "reh": 70,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -195,7 +204,7 @@
     {
       "gu": "강남구",
       "tmp": 5,
-      "reh": 75,
+      "reh": 65,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -204,7 +213,7 @@
     {
       "gu": "송파구",
       "tmp": 5,
-      "reh": 75,
+      "reh": 65,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
@@ -213,7 +222,7 @@
     {
       "gu": "강동구",
       "tmp": 5,
-      "reh": 75,
+      "reh": 65,
       "feelsLikeC": 5,
       "heatWaveAlert": false,
       "heatWaveSource": "official",
