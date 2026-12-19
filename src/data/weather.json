@@ -1,25 +1,6 @@
 {
-  "generatedAt": "2026-12-19T05:15:30.148Z",
+  "generatedAt": "2026-12-19T12:16:30.658Z",
   "baseDate": "20261219",
-  "baseTime": "1400",
-  "items": [
-    {
-      "gu": "동작구",
-      "tmp": 1,
-      "reh": 40,
-      "feelsLikeC": 1,
-      "heatWaveAlert": false,
-      "heatWaveSource": "official",
-      "recommendation": "외출하기 좋은 날씨예요"
-    },
-    {
-      "gu": "관악구",
-      "tmp": 1,
-      "reh": 40,
-      "feelsLikeC": 1,
-      "heatWaveAlert": false,
-      "heatWaveSource": "official",
-      "recommendation": "외출하기 좋은 날씨예요"
-    }
-  ]
+  "baseTime": "2000",
+  "items": []
 }
